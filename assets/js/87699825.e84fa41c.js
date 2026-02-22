@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_motion_canvas_docs=globalThis.webpackChunk_motion_canvas_docs||[]).push([[427],{7757(a){a.exports=JSON.parse('{"name":"docusaurus-theme-search-algolia","id":"default"}')}}]);

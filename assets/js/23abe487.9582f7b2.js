@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunk_motion_canvas_docs=globalThis.webpackChunk_motion_canvas_docs||[]).push([[911],{8518(e,n,t){t.r(n),t.d(n,{default:()=>s});var c=t(4041),a=t(396),l=t(657),o=t(5723);function s(){const{siteConfig:e}=(0,a.A)();return c.createElement(l.A,null,c.createElement("h2",null,"Site config"),c.createElement(o.A,{src:e,collapseDepth:3}))}}}]);
